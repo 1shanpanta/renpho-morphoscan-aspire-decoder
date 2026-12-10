@@ -1,5 +1,5 @@
 {
-  "name": "renpho-rmsc05-ble",
+  "name": "renpho-morphoscan-aspire-decoder",
   "version": "0.1.0",
   "description": "Clean-room Bluetooth Low Energy (BLE) decoder and frame builder for the RENPHO R-MSC05 (MorphoScan Aspire) body-composition scale",
   "type": "module",

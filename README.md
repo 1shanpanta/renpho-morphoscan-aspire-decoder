@@ -1,4 +1,4 @@
-# renpho-rmsc05-ble
+# renpho-morphoscan-aspire-decoder
 
 Clean-room, zero-dependency JavaScript/TypeScript Bluetooth Low Energy (BLE) protocol decoder and frame builder for the **RENPHO R-MSC05 (MorphoScan Aspire)** 8-electrode dual-frequency body-composition scale.
 
