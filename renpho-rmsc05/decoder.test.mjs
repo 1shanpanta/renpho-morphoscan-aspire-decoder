@@ -12,7 +12,7 @@ import {
   encodeProfileByte,
   Rmsc05SessionDecoder,
   validate55aaFrame,
-} from '../src/index.mjs';
+} from './index.mjs';
 
 const u16 = (n) => [(n >> 8) & 0xff, n & 0xff];
 const u32 = (n) => [(n >>> 24) & 0xff, (n >>> 16) & 0xff, (n >>> 8) & 0xff, n & 0xff];

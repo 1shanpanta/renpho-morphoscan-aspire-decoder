@@ -1,7 +1,7 @@
 {
-  "name": "renpho-morphoscan-aspire-decoder",
-  "version": "0.1.0",
-  "description": "Clean-room Bluetooth Low Energy (BLE) decoder and frame builder for the RENPHO R-MSC05 (MorphoScan Aspire) body-composition scale",
+  "name": "open-smart-scales",
+  "version": "0.2.0",
+  "description": "Clean-room, zero-dependency BLE protocol decoders and guides for 8-electrode smart body-composition scales (RENPHO R-MSC05 and Ovutek Royyt+ Pro)",
   "type": "module",
   "main": "./src/index.mjs",
   "types": "./src/index.d.ts",
@@ -9,20 +9,32 @@
     ".": {
       "types": "./src/index.d.ts",
       "import": "./src/index.mjs"
+    },
+    "./renpho-rmsc05": {
+      "types": "./renpho-rmsc05/index.d.ts",
+      "import": "./renpho-rmsc05/index.mjs"
+    },
+    "./ovutek-royyt-pro": {
+      "types": "./ovutek-royyt-pro/index.d.ts",
+      "import": "./ovutek-royyt-pro/index.mjs"
     }
   },
   "scripts": {
-    "test": "node --test"
+    "test": "node --test renpho-rmsc05/decoder.test.mjs ovutek-royyt-pro/decoder.test.mjs"
   },
   "keywords": [
-    "renpho",
-    "r-msc05",
-    "morphoscan",
-    "aspire",
     "ble",
     "bluetooth",
     "smart-scale",
-    "bia"
+    "bia",
+    "renpho",
+    "r-msc05",
+    "morphoscan",
+    "ovutek",
+    "royyt-pro",
+    "vfs755",
+    "lefu",
+    "torre"
   ],
   "license": "MIT"
 }
